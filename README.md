@@ -15,7 +15,7 @@ I managed client relationships, directed a small cross-functional team of develo
 
 ---
 
-## Projects
+## Personal Projects
 
 1. **[air-kv-llama.cpp](https://github.com/bGuzzo/air-kv-llama.cpp)**: Experimental cross-layer KV-cache sharing for `llama.cpp`. The implementation reduces KV memory for offline inference on Apple Silicon. Evaluated with Qwen3.5 models.
 2. **[Fin-AT](https://github.com/bGuzzo/fin-at)**: A financial autoregressive transformer written in Rust. The model reads 120 days of OHLCV data, predicts 45 candles at once, and computes portfolio weights.
