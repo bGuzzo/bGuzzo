@@ -32,9 +32,10 @@ I managed client relationships, directed a small cross-functional team of develo
 
 ## Personal Projects
 
-1. **[air-kv-llama.cpp](https://github.com/bGuzzo/air-kv-llama.cpp)**: Experimental cross-layer KV-cache sharing for `llama.cpp`. The implementation reduces KV memory for offline inference on Apple Silicon. Evaluated with Qwen3.5 models.
+1. **[Air-KV (llama.cpp)](https://github.com/bGuzzo/air-kv-llama.cpp)**: Experimental cross-layer KV-cache sharing for `llama.cpp`. The implementation reduces KV memory for offline inference on Apple Silicon. Evaluated with Qwen3.5 models.
 2. **[Fin-AT](https://github.com/bGuzzo/fin-at)**: A financial autoregressive transformer written in Rust. The model reads 120 days of OHLCV data, predicts 45 candles at once, and computes portfolio weights.
 3. **[swe-skill](https://github.com/bGuzzo/swe-skill)**: An Agent Skills package that gives coding agents one code style and one text style. It defines 26 core principles, with Python and PyTorch references.
+4. **[Pico-GPT](https://github.com/bGuzzo/pico-gpt)**: A 15.7M-parameter Llama-style chat model, trained from scratch on a CPU only. I used it in an Amazon internal conference as an educational LLM lecture. The repo covers the full pipeline: Wikipedia sentence split, BPE tokenizer, pretraining, fine-tuning, and a terminal chat. The weights are on [Hugging Face](https://huggingface.co/bguzzo2k/pico-gpt).
 
 ---
 
@@ -65,4 +66,5 @@ I managed client relationships, directed a small cross-functional team of develo
 * **LinkedIn:** [brunoguzzo](https://www.linkedin.com/in/guzzobruno/)
 * **Instagram:** [_brunoguzzo](https://www.instagram.com/_brunoguzzo/)
 * **GitHub:** [bGuzzo](https://github.com/bGuzzo)
+* **Hugging Face:** [bguzzo2k](https://huggingface.co/bguzzo2k)
 * **Resume:** [Bruno Guzzo CV](https://github.com/bGuzzo/latex-cv/blob/main/bruno-guzzo-cv.pdf)
